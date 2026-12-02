@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| **Téma:** | Využití verzovacího softwaru ve firmě |
+| **Téma:** | Verzovací software |
 | **Autor:** | Filip Poslední |
 | **Škola:** | VŠPJ |
 | **Předmět:** | Uživatelský software |
